@@ -4,7 +4,7 @@ date: 2026-11-16
 tags: ["daily-note", "cambridge"]
 ---
 
-Well, last week(end) I was submerged in a deluge of assignments and due dates. I've come to understand this is aplty termed the Cambridge "Week 5 Blues". Thankfully, I've now got a _bit_ of a respite and can concentrate on preparing for my DSP test and on my thesis proposal.
+Well, last week(end) I was submerged in a deluge of assignments and due dates. I've come to understand this is aptly termed the Cambridge "Week 5 Blues". Thankfully, I've now got a _bit_ of a respite and can concentrate on preparing for my DSP test and on my thesis proposal.
 
 Sadly, today was also the last DSP lecture. It was really enjoyable: even if my brain is still trying to process all the arcane information that's been packed into it over the past 6 weeks.
 
