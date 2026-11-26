@@ -8,6 +8,9 @@
     <title>{{ with .Title }}{{ printf "%s ⊢ " . }}{{ end }}{{ site.Title }}</title>
     <meta name="description" content="{{ with .Description }}{{ . | markdownify | plainify | chomp }}{{ else }}{{ .Site.Params.description }}{{ end }}">
     <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+    <!-- Mastodon verification and author attribution -->
+    <link rel="me" href="https://mathstodon.xyz/@subset">
+    <meta name="fediverse:creator" content="@subset@mathstodon.xyz">
     {{ partial "opengraph.html" . }}
     <link rel="stylesheet" href="{{ (resources.Get "css/style.css" | minify | fingerprint).RelPermalink }}">
     <link rel="stylesheet" href="{{ (resources.Get "css/syntax.css" | minify | fingerprint).RelPermalink }}">
