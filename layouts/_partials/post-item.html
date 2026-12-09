@@ -14,7 +14,7 @@
         {{- if .tags }}
         {{ partial "tags.html" (dict "page" $p "class" "post-tags--under-title") }}
         {{- end }}
-        {{- if .summary }}{{ with $p.Params.description }}
+        {{- if .summary }}{{ with $p.Description }}
         <div class="post-summary">{{ . | markdownify }}</div>
         {{- end }}{{ end }}
         {{- if .content }}

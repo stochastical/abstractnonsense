@@ -7,7 +7,7 @@
         </p>
         {{- end }}
         <h1>{{ .Title }}</h1>
-        {{- with .Params.description }}
+        {{- with .Description }}
         <p class="post-subtitle">{{ . | markdownify }}</p>
         {{- end }}
     </header>

@@ -5,7 +5,7 @@
     {{- range .Pages.ByWeight }}
     <a class="collection-card" href="{{ .RelPermalink }}">
         <span class="collection-title">{{ .Title }}</span>
-        {{- with .Params.description }}
+        {{- with .Description }}
         <span class="collection-description">{{ . | markdownify }}</span>
         {{- end }}
     </a>
