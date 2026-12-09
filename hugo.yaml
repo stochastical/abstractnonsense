@@ -69,6 +69,20 @@ markup:
     codeFences: true
     guessSyntax: true
 
+search:
+  enable: true
+  fragments: true
+  facets:
+    - tags
+  fields:
+    title: 10
+    headings: 5
+    description: 3
+    summary: 2
+    content: 1
+  includes:
+    - kind: page
+
 services:
   rss:
     limit: 30

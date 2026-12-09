@@ -1,0 +1,20 @@
+{{- /* Site search trigger. Hidden until search.js upgrades it (needs JS). */ -}}
+{{- with site.SearchClient -}}
+  {{- $client := . -}}
+  {{- if not hugo.IsDevelopment }}{{ $client = $client | minify | fingerprint }}{{ end -}}
+  <search class="site-search" hidden data-search-client="{{ $client.RelPermalink }}">
+    <button type="button" class="search-toggle" aria-haspopup="dialog" aria-label="Search">
+      <svg class="search-icon" aria-hidden="true" focusable="false"><use href="#icon-search"/></svg>
+    </button>
+    <dialog class="search-dialog" aria-label="Search">
+      <form method="dialog" class="search-form">
+        <svg class="search-icon" aria-hidden="true" focusable="false"><use href="#icon-search"/></svg>
+        <input type="search" name="q" placeholder="Search posts…" autocomplete="off" spellcheck="false" aria-label="Search posts">
+        <button class="search-close" aria-label="Close search"><kbd>Esc</kbd><span aria-hidden="true">✕</span></button>
+      </form>
+      <div class="search-tags" role="group" aria-label="Filter by tag" hidden></div>
+      <p class="search-status" role="status" aria-live="polite"></p>
+      <ol class="search-results"></ol>
+    </dialog>
+  </search>
+{{- end -}}

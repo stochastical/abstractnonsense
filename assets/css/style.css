@@ -1553,3 +1553,224 @@ span.blogroll-name { color: var(--color-faint); }
     margin-bottom: var(--space-sm);
 }
 .error-404 p { color: var(--color-muted); }
+
+/* ------------------------------- SEARCH --------------------------------- */
+.site-search {
+    display: contents;
+    &[hidden] { display: none; } /* display:contents would otherwise defeat [hidden] */
+}
+
+.search-toggle {
+    display: inline-flex;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-muted);
+    cursor: pointer;
+    transition: color var(--transition-fast);
+
+    &:hover,
+    &:focus-visible { color: var(--color-fg); }
+}
+.search-icon { inline-size: 1.1rem; block-size: 1.1rem; flex-shrink: 0; }
+
+/* The global reset zeroes margins, which defeats a modal dialog's default
+   auto-centring, so centre it explicitly. */
+.search-dialog {
+    --search-enter: 200ms;
+    --search-exit: 240ms;
+    --search-ease: cubic-bezier(.2, 0, .2, 1); /* same curve as --transition-* */
+
+    inline-size: min(var(--measure), 100dvw - 2 * var(--space-md));
+    max-block-size: min(34rem, 100dvh - 2 * var(--space-xl));
+    margin: 12dvh auto auto;
+    padding: 0;
+    flex-direction: column;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-lg);
+    background: var(--color-bg);
+    color: var(--color-fg);
+    box-shadow: 0 1.5rem 3rem -1rem color-mix(in oklab, black 35%, transparent);
+    overflow: hidden;
+
+    &[open] { display: flex; }
+
+    &::backdrop {
+        background: color-mix(in oklab, var(--color-bg) 55%, transparent);
+        backdrop-filter: blur(3px);
+    }
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-md) var(--space-lg);
+    color: var(--color-muted);
+
+    input {
+        flex: 1;
+        min-inline-size: 0;
+        padding: var(--space-xs) 0;
+        font: inherit;
+        font-family: var(--font-serif);
+        font-size: 1.15rem;
+        color: var(--color-fg);
+        background: none;
+        border: 0;
+        outline: 0;
+        appearance: none;
+
+        &::placeholder { color: var(--color-faint); }
+        &::-webkit-search-cancel-button { display: none; }
+    }
+}
+
+.search-close {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-muted);
+    font-family: var(--font-sans);
+    cursor: pointer;
+
+    kbd {
+        font: inherit;
+        font-size: 0.72rem;
+        padding: 0.1rem 0.4rem;
+        border: 1px solid var(--color-border-strong);
+        border-radius: var(--radius-sm);
+    }
+    span { display: none; }
+
+    /* No physical Esc key on touch devices: show a close glyph instead. */
+    @media (hover: none) {
+        kbd { display: none; }
+        span { display: inline; font-size: 1.1rem; }
+    }
+}
+
+.search-status {
+    margin: 0;
+    padding: 0 var(--space-lg);
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    color: var(--color-faint);
+
+    &:empty { display: none; }
+}
+
+/* Tag filter chips reuse .tag-card; aria-pressed marks an active filter. */
+.search-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+    padding: 0 var(--space-lg) var(--space-sm);
+
+    &[hidden] { display: none; }
+
+    .tag-card {
+        cursor: pointer;
+        font-size: 0.75rem;
+
+        &:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+        &[aria-pressed="true"] {
+            color: var(--color-bg);
+            background: var(--color-accent);
+
+            .tag-count { color: inherit; opacity: 0.8; }
+        }
+    }
+}
+
+.search-results {
+    list-style: none;
+    margin: 0;
+    padding: var(--space-xs) 0 var(--space-sm);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    &:empty { padding: 0; }
+    li { margin: 0; }
+
+    a {
+        display: block;
+        padding: var(--space-sm) var(--space-lg);
+        color: inherit;
+        text-decoration: none;
+
+        &:hover,
+        &:focus-visible {
+            background: var(--color-surface);
+            outline: 0;
+            box-shadow: inset 2px 0 0 var(--color-accent);
+        }
+    }
+
+    strong {
+        display: block;
+        font-family: var(--font-serif);
+        font-weight: 650;
+        line-height: 1.25;
+    }
+
+    small {
+        display: block;
+        margin-top: var(--space-2xs);
+        font-size: 0.85rem;
+        line-height: 1.4;
+        color: var(--color-muted);
+    }
+
+    mark { background: var(--color-mark-bg); color: inherit; border-radius: var(--radius-sm); }
+}
+
+.search-context,
+.search-section {
+    display: block;
+    margin-top: var(--space-2xs);
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.02em;
+    color: var(--color-faint);
+}
+.search-section { color: var(--color-muted); }
+
+/* Motion: lens nudge on the toggle, soft entrance and slightly slower exit for
+   the dialog. `display`/`overlay` with allow-discrete keep it on screen (and in
+   the top layer) while the exit transition runs. */
+@media (prefers-reduced-motion: no-preference) {
+    .search-toggle .search-icon { transition: transform var(--transition-base); transform-origin: 45% 45%; }
+    .search-toggle:is(:hover, :focus-visible) .search-icon { transform: rotate(-8deg) scale(1.1); }
+
+    /* Transitions on the closed state govern the exit; those on [open] the entrance. */
+    .search-dialog {
+        opacity: 0;
+        translate: 0 0.5rem; /* closed state; the exit mirrors the entrance */
+        transition: opacity var(--search-exit) var(--search-ease), translate var(--search-exit) var(--search-ease),
+                    display var(--search-exit) allow-discrete, overlay var(--search-exit) allow-discrete;
+
+        &[open] {
+            opacity: 1;
+            translate: 0 0;
+            transition: opacity var(--search-enter) var(--search-ease), translate var(--search-enter) var(--search-ease),
+                        display var(--search-enter) allow-discrete, overlay var(--search-enter) allow-discrete;
+
+            @starting-style { opacity: 0; translate: 0 0.5rem; }
+        }
+
+        &::backdrop {
+            opacity: 0;
+            transition: opacity var(--search-exit) var(--search-ease),
+                        display var(--search-exit) allow-discrete, overlay var(--search-exit) allow-discrete;
+        }
+        &[open]::backdrop {
+            opacity: 1;
+            transition: opacity var(--search-enter) var(--search-ease),
+                        display var(--search-enter) allow-discrete, overlay var(--search-enter) allow-discrete;
+
+            @starting-style { opacity: 0; }
+        }
+    }
+}
