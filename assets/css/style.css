@@ -389,6 +389,41 @@ figcaption {
     font-style: italic;
 }
 
+/* Grid of linked, captioned images (e.g. a plot/diagram gallery). Unlike a
+   markdown table of images, columns shrink to fit the viewport instead of
+   forcing horizontal scroll at each image's native size. */
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-lg) var(--space-xl);
+    margin-block: var(--space-xl);
+}
+
+.image-gallery figure {
+    margin: 0;
+}
+
+.image-gallery a {
+    display: block;
+}
+
+.image-gallery img {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: #fff;
+    transition: border-color var(--transition-fast);
+}
+
+.image-gallery a:hover img,
+.image-gallery a:focus-visible img {
+    border-color: var(--color-accent);
+}
+
+.image-gallery figcaption {
+    margin-top: var(--space-xs);
+    font-style: normal;
+}
+
 /* ------------------------------ TABLES ---------------------------------- */
 table {
     width: 100%;
