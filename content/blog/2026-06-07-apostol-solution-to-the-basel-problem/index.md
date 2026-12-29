@@ -45,7 +45,7 @@ Where we interchange the series and the integrals by Fubini's theorem, since $(x
 Now use the linear change of variables $x=u-v$, $y=u+v$:
 
 <figure>
-  <img src="change-of-variables.svg" alt="Diagram of the change of variables from the unit square in (x,y) to a diamond in (u,v) coordinates" style="margin-inline: auto;" />
+  <img src="change-of-variables.svg" width="440" height="347" alt="Diagram of the change of variables from the unit square in (x,y) to a diamond in (u,v) coordinates" style="margin-inline: auto;" />
   <figcaption>Image of $[0,1]^2$ under the map $x=u-v$, $y=u+v$ in $(u,v)$-coordinates.</figcaption>
 </figure>
 

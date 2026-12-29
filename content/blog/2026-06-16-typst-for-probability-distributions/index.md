@@ -38,22 +38,22 @@ You can click on an image in the panel below to see the corresponding source cod
 ### Discrete distributions
 
 <div class="image-gallery">
-<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/bernoulli.typ"><img src="gallery/bernoulli.svg" alt="Bernoulli PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Bernoulli</figcaption></figure>
-<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/binomial.typ"><img src="gallery/binomial.svg" alt="Binomial PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Binomial</figcaption></figure>
-<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/categorical.typ"><img src="gallery/categorical.svg" alt="Categorical PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Categorical</figcaption></figure>
-<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/geometric.typ"><img src="gallery/geometric.svg" alt="Geometric PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Geometric</figcaption></figure>
-<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/poisson.typ"><img src="gallery/poisson.svg" alt="Poisson PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Poisson</figcaption></figure>
-<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/discrete-uniform.typ"><img src="gallery/discrete-uniform.svg" alt="Discrete Uniform PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Discrete Uniform</figcaption></figure>
+<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/bernoulli.typ"><img src="gallery/bernoulli.svg" width="458" height="256" alt="Bernoulli PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Bernoulli</figcaption></figure>
+<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/binomial.typ"><img src="gallery/binomial.svg" width="495" height="257" alt="Binomial PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Binomial</figcaption></figure>
+<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/categorical.typ"><img src="gallery/categorical.svg" width="458" height="257" alt="Categorical PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Categorical</figcaption></figure>
+<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/geometric.typ"><img src="gallery/geometric.svg" width="495" height="257" alt="Geometric PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Geometric</figcaption></figure>
+<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/poisson.typ"><img src="gallery/poisson.svg" width="495" height="257" alt="Poisson PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Poisson</figcaption></figure>
+<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/discrete-uniform.typ"><img src="gallery/discrete-uniform.svg" width="463" height="257" alt="Discrete Uniform PMF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Discrete Uniform</figcaption></figure>
 </div>
 
 ### Continuous distributions
 
 <div class="image-gallery">
-<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/beta.typ"><img src="gallery/beta.svg" alt="Beta distribution PDF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Beta</figcaption></figure>
-<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/continuous-uniform.typ"><img src="gallery/continuous-uniform.svg" alt="Continuous Uniform distribution PDF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Continuous Uniform</figcaption></figure>
-<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/exponential.typ"><img src="gallery/exponential.svg" alt="Exponential distribution PDF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Exponential</figcaption></figure>
-<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/gamma.typ"><img src="gallery/gamma.svg" alt="Gamma distribution PDF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Gamma</figcaption></figure>
-<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/normal.typ"><img src="gallery/normal.svg" alt="Normal distribution PDF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Normal</figcaption></figure>
+<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/beta.typ"><img src="gallery/beta.svg" width="492" height="256" alt="Beta distribution PDF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Beta</figcaption></figure>
+<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/continuous-uniform.typ"><img src="gallery/continuous-uniform.svg" width="462" height="256" alt="Continuous Uniform distribution PDF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Continuous Uniform</figcaption></figure>
+<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/exponential.typ"><img src="gallery/exponential.svg" width="500" height="257" alt="Exponential distribution PDF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Exponential</figcaption></figure>
+<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/gamma.typ"><img src="gallery/gamma.svg" width="495" height="257" alt="Gamma distribution PDF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Gamma</figcaption></figure>
+<figure><a href="https://github.com/stochastical/distro/blob/main/docs/gallery/normal.typ"><img src="gallery/normal.svg" width="477" height="257" alt="Normal distribution PDF (left) and CDF (right)" loading="lazy" decoding="async"></a><figcaption>Normal</figcaption></figure>
 </div>
 
 ## Programming in Typst
