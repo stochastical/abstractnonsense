@@ -110,7 +110,16 @@
         </span>
         {{- end }}
         {{- if $b.url }}
-        <a href="{{ $b.url }}" class="book-title-link">{{ $b.title }}</a>
+        {{- $url := $b.url }}
+        {{- /* Internal links must resolve to a page, as relref does in Markdown. */ -}}
+        {{- if and (hasPrefix $url "/") (not (hasPrefix $url "//")) }}
+          {{- with site.GetPage (strings.TrimSuffix "/" $url) }}
+            {{- $url = .RelPermalink }}
+          {{- else }}
+            {{- errorf "data/books.yaml: %q links to %q, which is not a page" $b.title $url }}
+          {{- end }}
+        {{- end }}
+        <a href="{{ $url }}" class="book-title-link">{{ $b.title }}</a>
         {{- else }}
         <strong class="book-title">{{ $b.title }}</strong>
         {{- end }}

@@ -6,7 +6,7 @@ aliases:
   - /micro-blog/2026-01-14-github-hijacks-and-breaks-browser-search/
 ---
 
-I like to keep a [word list](/library/words/) of any new and interesting words I come across day-to-day. Today I was curious how many entries were in my list and went to search the [YAML file](https://github.com/stochastical/abstractnonsense/blob/main/data/vocabulary.yaml) on GitHub.
+I like to keep a [word list]({{< relref "/library/words" >}}) of any new and interesting words I come across day-to-day. Today I was curious how many entries were in my list and went to search the [YAML file](https://github.com/stochastical/abstractnonsense/blob/main/data/vocabulary.yaml) on GitHub.
 
 To my delight, I discover that GitHub has hijacked the native `Cmd-F` browser search. To top it off, seems the maximum number of matches GitHub's search returns is limited to `200`.
 

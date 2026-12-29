@@ -48,7 +48,7 @@ $$
 
 has eigenvalues $\{\frac{1}{2}(3 \pm \sqrt{3}i), 5\}$ ([WolframAlpha](https://www.wolframalpha.com/input?i=eigenvalues+%5B%5B2%2C+-1%2C+0%5D%2C+%5B1%2C++1%2C+0%5D%2C+%5B0%2C+0%2C+5%5D%5D)) and Gershgorin circles: $D(2, 1), D(1, 1), D(5, 0)$. So the pair of complex conjugate eigenvalues lie *exactly* on the boundary of the first two circles $((3/2-2)^2+(\sqrt{3}/2-0)^2\le 1^2)$ and the real eigenvalue coincides directly with the degenerate Gershgorin circle $D(5, 0)$. Try it above to see what it looks like!
 
-Or, for my [favourite class of matrices](/blog/2025-08-09-hard-problems-the-hadamard-matrix-problem), if we use a 4th-order Hadamard matrix:
+Or, for my [favourite class of matrices]({{< relref "/blog/2025-08-09-hard-problems-the-hadamard-matrix-problem" >}}), if we use a 4th-order Hadamard matrix:
 
 $$
 H_{4} = \begin{bmatrix}
@@ -422,7 +422,7 @@ I would never have attempted this project with JS, but learning and implementing
 There's a lot left to learn. For instance, I don't really understand lifetimes yet, or how the debugger works, or how to implement custom macros.
 
 As usual, I've got too many questions and too many things I'd like to explore, and here's a list to myself so I don't forget:
-1. I'd like to revisit my [Heuristics for Minimum Euclidean Skeletons](/blog/2025-11-09-heuristics-for-minimum-euclidean-skeletons/) algorithm and implement it in Rust & WASM for an interactive web demo. My code for this project was some pretty dusty Python using [NetworkX](https://github.com/networkx/networkx), but I'm sure with hindsight it could be vastly improved.
+1. I'd like to revisit my [Heuristics for Minimum Euclidean Skeletons]({{< relref "/blog/2025-11-09-heuristics-for-minimum-euclidean-skeletons" >}}) algorithm and implement it in Rust & WASM for an interactive web demo. My code for this project was some pretty dusty Python using [NetworkX](https://github.com/networkx/networkx), but I'm sure with hindsight it could be vastly improved.
 2. I'd also like to explore what classes of matrices have interesting spectra. I could have some sort of drop-down that randomly generates such matrices (e.g. stochastic matrices, positive definite matrices, etc.) for my interactive component.
 3. After writing the eigenvalue solver and visualisation, I stumbled across a post on [Gerschgorin Disks and Brauer's ovals of Cassini](https://bwlewis.github.io/cassini/). This is really cool! I love that you can get [even tighter bounds](https://planetmath.org/brauersovalstheorem) by considering pairwise interactions between the matrix's rows!
 4. Can we minimise the amount of explicit JavaScript glue and implement more of the *frontend* in Rust using the [`js-sys`](https://docs.rs/js-sys/latest/js_sys/)/[`web-sys`](https://docs.rs/web-sys/latest/web_sys/) crates too? Or go even further and use a fully-fledged framework like [`Leptos`](https://github.com/leptos-rs/leptos) or [`dioxus`](https://github.com/DioxusLabs/dioxus)? In particular, I don't really love the way SVGs are constructed with JS, and it'd be nice to have a more declarative interface for it in pure Rust.

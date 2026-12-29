@@ -19,7 +19,7 @@ Importantly, they [warn you](https://docs.jax.dev/en/latest/random-numbers.html#
 
 > The rule of thumb is: never reuse keys (unless you want identical outputs). **Reusing the same state will cause sadness and monotony, depriving the end user of lifegiving chaos.**
 
-Maybe I should start a [collection](/microblog/2026-03-04-activation-functions-and-empiricism/) of humorous academic refrains....
+Maybe I should start a [collection]({{< relref "/microblog/2026-03-04-activation-functions-and-empiricism" >}}) of humorous academic refrains....
 
 In Typst, there's a package called [`suiji`](https://typst.app/universe/package/suiji/) that provides pure functions for random-number generation. That allows me to use it within my `distro` package to produce random variates from distributions using [inverse transform sampling](https://en.wikipedia.org/wiki/Inverse_transform_sampling):
 

@@ -8,4 +8,4 @@ Math formula typesetting is rendered by [MathJax](https://github.com/mathjax/Mat
 
 For analytics, I use [Umami](https://github.com/umami-software/umami), which is anonymised, cookie-less and privacy-preserving.
 
-The source code is available on [GitHub](https://github.com/stochastical/abstractnonsense). When I write about more substantive changes pertaining to this site, I'll tag the post with [`abstractnonsense.xyz`](/tags/abstractnonsense.xyz/).
+The source code is available on [GitHub](https://github.com/stochastical/abstractnonsense). When I write about more substantive changes pertaining to this site, I'll tag the post with [`abstractnonsense.xyz`]({{< relref "/tags/abstractnonsense.xyz" >}}).

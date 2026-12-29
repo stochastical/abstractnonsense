@@ -7,7 +7,7 @@ aliases:
   - /micro-blog/2025-06-03-writing-in-future-tense-machine-time/
 ---
 
-I [published a blog post](/blog/2025-06-03-this-blog-has-been-featured-by-github/) last night but it never appeared on the site. My GitHub Actions workflow kicked in, my commit hit the server, my Cloudflare build completed with no warnings or errors  - everything looked good.
+I [published a blog post]({{< relref "/blog/2025-06-03-this-blog-has-been-featured-by-github" >}}) last night but it never appeared on the site. My GitHub Actions workflow kicked in, my commit hit the server, my Cloudflare build completed with no warnings or errors  - everything looked good.
 
 The culprit? Timezone mismatch. I'm writing from AEST (+10, I'm in Melbourne), but Cloudflare Pages Workers builds in UTC ("server time"). Hugo saw my future timestamp and politely ignored the post.
 

@@ -4,7 +4,7 @@ date: 2026-09-02
 tags: ['mathematics']
 ---
 
-I discovered a neat way to derive Stirling's approximation for the factorial in a succinct manner. I came across this neat derivation in _Information Theory, Inference and Learning Algorithms_ by David J.C. MacKay (though I've also just noticed that it's listed on the [Wikipedia page](https://en.wikipedia.org/wiki/Stirling's_approximation#Using_the_Central_Limit_Theorem_and_the_Poisson_distribution) too). This is an addendum of sorts to my [*Factorial Overflow*](/blog/2026-05-25-factorial-overflow) post.
+I discovered a neat way to derive Stirling's approximation for the factorial in a succinct manner. I came across this neat derivation in _Information Theory, Inference and Learning Algorithms_ by David J.C. MacKay (though I've also just noticed that it's listed on the [Wikipedia page](https://en.wikipedia.org/wiki/Stirling's_approximation#Using_the_Central_Limit_Theorem_and_the_Poisson_distribution) too). This is an addendum of sorts to my [*Factorial Overflow*]({{< relref "/blog/2026-05-25-factorial-overflow" >}}) post.
 
 Consider an indexed family of Poisson random variables $N_{\lambda }\sim \operatorname{Pn}(\lambda), \lambda \in \mathbb N$ with probability mass functions
 

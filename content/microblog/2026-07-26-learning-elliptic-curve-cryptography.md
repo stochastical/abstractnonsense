@@ -5,7 +5,7 @@ link: 'https://martin.kleppmann.com/papers/curve25519.pdf'
 date: 2026-07-26
 ---
 
-As of late, I've been trying to learn about cryptography more rigorously. I quite enjoyed [Real-World Cryptography](/microblog/2026-03-30-real-world-cryptography-by-david-wong) by David Wong, but there's a lot of group theory and low-level machinery to continue learning.
+As of late, I've been trying to learn about cryptography more rigorously. I quite enjoyed [Real-World Cryptography]({{< relref "/microblog/2026-03-30-real-world-cryptography-by-david-wong" >}}) by David Wong, but there's a lot of group theory and low-level machinery to continue learning.
 
 Martin Kleppmann has an exemplary tutorial on [Implementing Curve25519/X25519: A Tutorial on Elliptic Curve Cryptography](https://martin.kleppmann.com/papers/curve25519.pdf) that I worked through.
 

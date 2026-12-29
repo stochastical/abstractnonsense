@@ -7,7 +7,7 @@ tags:
 date: "2026-06-06"
 ---
 
-Continuing on from my [collection](/tags/quote) of humorous mathematical aphorisms, today's excerpt is an exercise from *Calculus* by Michael Spivak (4 ed.).
+Continuing on from my [collection]({{< relref "/tags/quote" >}}) of humorous mathematical aphorisms, today's excerpt is an exercise from *Calculus* by Michael Spivak (4 ed.).
 
 > **Chapter 10, Question 2**. *Find $f'(x)$ for each of the following functions $f$. (It took the author 20 minutes to compute the derivatives for the answer section, and it should not take you much longer: Although rapid calculation is not the goal of mathematics, if you hope to treat theoretical applications of the Chain Rule with aplomb, these concrete applications should be child's play--mathematicians like to pretend that they can't even add, but most of them can when they have to.)*
 >

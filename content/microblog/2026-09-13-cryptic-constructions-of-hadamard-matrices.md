@@ -7,7 +7,7 @@ On August 12, 2026, Levent Alpöge of Anthropic [posted on X](https://x.com/__al
 
 $$ H H^\intercal = n I_n .$$
 
-It is conjectured that such matrices exist for all orders $4n$, where $n$ is any positive integer. This is an open problem that has [long intrigued me](/blog/2025-08-09-hard-problems-the-hadamard-matrix-problem/), and it’s exciting to see progress!
+It is conjectured that such matrices exist for all orders $4n$, where $n$ is any positive integer. This is an open problem that has [long intrigued me]({{< relref "/blog/2025-08-09-hard-problems-the-hadamard-matrix-problem" >}}), and it’s exciting to see progress!
 
 However, the post was, in the unfortunate style du jour, a “[vaguepost](https://en.wikipedia.org/wiki/Vagueposting)”: an intentionally cryptic post to bait users into engagement. This is a term that I hadn't come across before but that I think is apropos (especially in light of the similar [Jacobian conjecture](https://en.wikipedia.org/wiki/Jacobian_conjecture) resolution).
 

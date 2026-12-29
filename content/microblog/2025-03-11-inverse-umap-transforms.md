@@ -18,4 +18,4 @@ The example images of handwritten digits here are sampled from the compressed _p
 
 On a related note, the whole [explanatory article for UMAP](https://umap-learn.readthedocs.io/en/latest/how_umap_works.html) is a beautiful work of exposition, full of rich ideas that make one ponder deeply. I only wish I understood everything in here end-to-end.
 
-[^1]: See also [Week 21](/microblog/2023-05-21-week-21/) from the microblog.
+[^1]: See also [Week 21]({{< relref "/microblog/2023-05-21-week-21" >}}) from the microblog.

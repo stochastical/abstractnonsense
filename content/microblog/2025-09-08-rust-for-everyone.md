@@ -6,7 +6,7 @@ aliases:
   - /micro-blog/2025-09-08-rust-for-everyone/
 ---
 
-A [while ago](/microblog/2023-05-28-week-22/) I mentioned that I thought that Rust was a fiendishly complex language at first glance. Well, that hasn't changed. Don't get me wrong, I love Rust, and I wish I had the time to dive deeper into it, but it has a steep learning curve.
+A [while ago]({{< relref "/microblog/2023-05-28-week-22" >}}) I mentioned that I thought that Rust was a fiendishly complex language at first glance. Well, that hasn't changed. Don't get me wrong, I love Rust, and I wish I had the time to dive deeper into it, but it has a steep learning curve.
 
 That said, I recently came across a fantastic video, ["Rust for Everyone"](https://www.youtube.com/watch?v=R0dP-QR5wQo), presented by Will Crichton at Jane Street that explores the various tools he's built to make Rust more accessible to newcomers. It's not in the video description, but here's an outline of the tools Will discusses:
 
