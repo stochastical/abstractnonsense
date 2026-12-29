@@ -10,6 +10,7 @@ description: |
 I recently stumbled across the [Gershgorin Circle Theorem](https://en.wikipedia.org/wiki/Gershgorin_circle_theorem) and thought it was perfectly suited to an interactive visualisation:
 
 {{< publish-html-as-resource >}}
+
 {{< iframe src="component/component.html" title="Gershogrin Circle Theorem" >}}
 
 The problem is I'm no web developer, and I don't really like JavaScript. So, the eigenvalue computation in the interactive component above is written in Rust, compiled to WebAssembly, and wrapped up with some HTML and JavaScript. As the old mathematics adage goes: *if you can't solve the base problem, turn it into multiple problems*.
