@@ -1,3 +1,5 @@
+{{- /* Each paginated page is canonical for itself, not for page 1. */ -}}
+{{ define "canonical" }}<link rel="canonical" href="{{ .Paginator.URL | absURL }}">{{ end }}
 {{ define "main" }}
 {{ partial "page-header.html" . }}
 
