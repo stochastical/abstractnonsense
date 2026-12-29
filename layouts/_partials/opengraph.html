@@ -41,5 +41,8 @@
 {{- with partial "_funcs/get-page-images" . }}
   {{- range . | first 6 }}
 <meta property="og:image" content="{{ .Permalink }}">
+    {{- if eq .Permalink (absURL (index site.Params.images 0)) }}
+<meta property="og:image:alt" content="{{ site.Title }} logo">
+    {{- end }}
   {{- end }}
 {{- end }}

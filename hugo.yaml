@@ -4,6 +4,9 @@ title: "Abstract Nonsense"
 
 params:
   description: "A blog about Mathematics and Computer Science."
+  # Fallback social preview image
+  images:
+    - favicon/favicon-512.png
   mainSections:
     - blog
     - microblog
