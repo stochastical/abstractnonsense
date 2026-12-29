@@ -15,6 +15,10 @@
     <link rel="me" href="https://mathstodon.xyz/@subset">
     <meta name="fediverse:creator" content="@subset@mathstodon.xyz">
     {{ partial "opengraph.html" . }}
+    {{- /* Posts only: makes Zotero import them as "Blog Post". */ -}}
+    {{- if and .IsPage (in site.Params.mainSections .Section) }}
+    {{ partial "zotero.html" . }}
+    {{- end }}
     <link rel="stylesheet" href="{{ (resources.Get "css/style.css" | minify | fingerprint).RelPermalink }}">
     <link rel="stylesheet" href="{{ (resources.Get "css/syntax.css" | minify | fingerprint).RelPermalink }}">
     <!-- RSS feed -->

@@ -11,6 +11,7 @@ params:
   math: true
   author:
     name: Yossi Frenkel
+    citationName: "Frenkel, Yossi"
     email: hello@abstractnonsense.xyz
 
 # Pagination settings

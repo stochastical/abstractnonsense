@@ -1,0 +1,9 @@
+{{- /* Citation metadata for Zotero's "Embedded Metadata" translator. Only the
+       item type and author are needed: Zotero takes the title, blog name, date,
+       tags and abstract from Open Graph, and the language from <html lang>.
+       "z:" is the translator's built-in prefix for its own namespace.
+       Do not add citation_journal_title: it forces "Journal Article".
+       https://www.zotero.org/support/dev/exposing_metadata
+       https://github.com/zotero/translators/blob/master/Embedded%20Metadata.js */ -}}
+<meta property="z:itemType" content="blogPost">
+<meta name="citation_author" content="{{ site.Params.author.citationName }}">
