@@ -47,6 +47,10 @@ markup:
       attribute:
         block: true
     extensions:
+      # Keeps footnote ids unique when list pages show several posts at once
+      footnote:
+        enable: true
+        enableAutoIDPrefix: true
       # Reference: https://gohugo.io/content-management/mathematics
       passthrough:
         delimiters:
