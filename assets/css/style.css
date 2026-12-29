@@ -75,7 +75,7 @@
 }
 
 /* min-width:0 only where it matters (flex/grid children) */
-:is(main, article, section, header, footer, ul, ol, dl, .post-list,
+:is(main, article, section, aside, header, footer, ul, ol, dl, .post-list,
     .tags-index, .collections-grid) > * {
     min-width: 0;
 }
