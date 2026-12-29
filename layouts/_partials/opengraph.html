@@ -1,0 +1,45 @@
+{{- /* Overrides Hugo's embedded partial (v0.173) so that og:description is
+       plain text rather than raw Markdown. Audio, video, series and Facebook
+       tags are left out as the site has none. */ -}}
+<meta property="og:url" content="{{ .Permalink }}">
+
+{{- with site.Title | plainify }}
+<meta property="og:site_name" content="{{ . }}">
+{{- end }}
+
+{{- with or .Title site.Title | plainify }}
+<meta property="og:title" content="{{ . }}">
+{{- end }}
+
+{{- with partial "description.html" . }}
+<meta property="og:description" content="{{ . }}">
+{{- end }}
+
+{{- with or .Params.locale site.Language.Locale }}
+<meta property="og:locale" content="{{ replace . `-` `_` }}">
+{{- end }}
+
+{{- if .IsPage }}
+<meta property="og:type" content="article">
+  {{- with .Section }}
+<meta property="article:section" content="{{ . }}">
+  {{- end }}
+  {{- $iso8601 := "2006-01-02T15:04:05-07:00" }}
+  {{- with .PublishDate }}
+<meta property="article:published_time" {{ .Format $iso8601 | printf "content=%q" | safeHTMLAttr }}>
+  {{- end }}
+  {{- with .Lastmod }}
+<meta property="article:modified_time" {{ .Format $iso8601 | printf "content=%q" | safeHTMLAttr }}>
+  {{- end }}
+  {{- range .GetTerms "tags" | first 6 }}
+<meta property="article:tag" content="{{ .Page.Title | plainify }}">
+  {{- end }}
+{{- else }}
+<meta property="og:type" content="website">
+{{- end }}
+
+{{- with partial "_funcs/get-page-images" . }}
+  {{- range . | first 6 }}
+<meta property="og:image" content="{{ .Permalink }}">
+  {{- end }}
+{{- end }}
