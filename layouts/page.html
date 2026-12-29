@@ -19,5 +19,16 @@
         {{ partial "tags.html" $ }}
     </footer>
     {{- end }}
+
+    {{- with index (partialCached "backlinks.html" . "all") (lower .RelPermalink) }}
+    <section class="linked-from" aria-labelledby="linked-from-heading">
+        <h2 id="linked-from-heading">Linked from</h2>
+        <ul class="post-list" role="list">
+            {{- range sort . "Date" "desc" }}
+            {{ partial "post-item.html" (dict "page" . "dateFormat" "2 Jan 2006" "heading" "h3") }}
+            {{- end }}
+        </ul>
+    </section>
+    {{- end }}
 </article>
 {{ end }}

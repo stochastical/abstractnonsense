@@ -1,0 +1,31 @@
+{{- /* Reverse index of internal links between posts.
+       Returns a map of target path -> slice of the posts linking to it.
+       It covers the whole site, so call it through partialCached.
+       Reads rendered .Content, so Markdown links, reference links, raw HTML
+       and links inside footnotes are all picked up. */ -}}
+{{- $index := dict -}}
+{{- $self := printf `^https?://(www\.)?%s` (replace (urls.Parse site.BaseURL).Host "." `\.`) -}}
+
+{{- range where site.RegularPages "Section" "in" site.Params.mainSections -}}
+  {{- $source := . -}}
+  {{- $targets := slice -}}
+  {{- range findRESubmatch `<a\s[^>]*?href="([^"]+)"` .Content -}}
+    {{- /* Normalise to "/section/slug/": drop our own host, query and fragment. */ -}}
+    {{- $href := replaceRE $self "" (index . 1) -}}
+    {{- $href = replaceRE `[?#].*$` "" $href -}}
+    {{- if and (hasPrefix $href "/") (not (hasPrefix $href "//")) -}}
+      {{- $target := printf "%s/" (strings.TrimSuffix "/" $href) | lower -}}
+      {{- if ne $target (lower $source.RelPermalink) -}}
+        {{- $targets = $targets | append $target -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- /* uniq: a post that links somewhere twice is listed once. */ -}}
+  {{- range uniq $targets -}}
+    {{- $sources := index $index . | default slice -}}
+    {{- $index = merge $index (dict . ($sources | append $source)) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- return $index -}}

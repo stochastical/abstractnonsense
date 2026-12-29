@@ -758,6 +758,25 @@ article > footer {
     margin-top: var(--space-2xl);
 }
 
+/* "Linked from": backlinks at the foot of a post, in quieter .post-list rows */
+.linked-from {
+    margin-top: var(--space-2xl);
+    border-top: 1px solid var(--color-border);
+}
+
+.linked-from h2 {
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+}
+
+.linked-from .post-list { gap: 0; }
+
+.linked-from .post-title { font-size: 1rem; }
+
 /* Heading anchor (#) — always visible, gentle */
 .heading-anchor {
     color: var(--color-faint);
