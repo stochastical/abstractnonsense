@@ -12,7 +12,7 @@ This weekend has been a good opportunity to catch-up on assignments. I handed in
 
 I've also received some (minor) feedback on my thesis proposal to address, and when I get some time I urgently need to think about PhD supervisors, applications, and scholarship. I've resolved that I would like to do a PhD, but I have a few different directions of interest, and I would benefit from some more discussions with people to get a feel for what opportunities there are. Unfortunately, despite having just arrived in Cambridge, the PhD applications here for CS are due in just a few weeks!
 
-### Assorted Readings
+## Assorted Readings
 
 > I thought it might be nice to jot down some thoughts on recent pieces that I've read.
 > I would like to come up with a more systematic way of recording the content I come across, and making my thoughts on it public. But, for now, the daily-note will suffice.
