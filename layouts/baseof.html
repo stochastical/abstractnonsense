@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <title>{{ with .Title }}{{ printf "%s ⊢ " . }}{{ end }}{{ site.Title }}</title>
-    <meta name="description" content="{{ with .Description }}{{ . | markdownify | plainify | chomp }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+    <meta name="description" content="{{ partial "description.html" . }}">
     {{- if ne .Kind "404" }}
     {{ block "canonical" . }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
     {{- end }}

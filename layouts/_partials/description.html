@@ -1,0 +1,19 @@
+{{- /* Plain-text description of a page, for <meta> and Open Graph tags.
+       Uses the front matter description, then the post summary, then the
+       site description. */ -}}
+{{- $text := site.Params.description -}}
+{{- if .Description -}}
+  {{- /* Descriptions may contain Markdown: render it before stripping tags. */ -}}
+  {{- $text = .Description | markdownify | plainify | htmlUnescape -}}
+{{- else if .IsPage -}}
+  {{- /* Drop footnotes and heading anchors, which read as noise in a summary. */ -}}
+  {{- $summary := printf "%s" .Summary -}}
+  {{- $summary = replaceRE `(?s)<small class="footnote-aside".*?</small>` "" $summary -}}
+  {{- $summary = replaceRE `(?s)<label [^>]*class="footnote-trigger".*?</label>` "" $summary -}}
+  {{- $summary = replaceRE `(?s)<a class="heading-anchor".*?</a>` "" $summary -}}
+  {{- $summary = replaceRE `\s+` " " ($summary | plainify | htmlUnescape) -}}
+  {{- with trim $summary " " -}}
+    {{- $text = . | truncate 200 | htmlUnescape -}}
+  {{- end -}}
+{{- end -}}
+{{- return (trim $text "\n\r\t ") -}}
