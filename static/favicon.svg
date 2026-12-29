@@ -11,7 +11,8 @@
     }
 
     #site-logo path {
-      stroke: var(--site-logo-primary);
+      /* The page accent when inlined; the colours above as a tab icon. */
+      stroke: var(--color-accent, var(--site-logo-primary));
       stroke-width: 4;
       stroke-linecap: round;
       stroke-linejoin: round;
