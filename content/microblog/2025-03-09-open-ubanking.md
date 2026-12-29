@@ -13,7 +13,7 @@ Also known as [Open Banking](https://www.ausbanking.org.au/priorities/open-banki
 
 Unfortunately, due to how the standard is enforced, it's pretty tough to get access to your own transactions without going through an "approved data broker" that charges a premium for it (like [Basiq](https://www.basiq.io/home.html)), or a free app with limited export support like [Frollo](https://frollo.com.au).
 
-Well, if you're a [Ubank](http://ubank.com.au/) customer, it appears some genius has reverse-engineered the internal Ubank API from examining the API requests the frontend makes, and has exposed it as a Python-consumable API with Passkey authentication support. Genius.
+Well, if you're a [Ubank](https://ubank.com.au/) customer, it appears some genius has reverse-engineered the internal Ubank API from examining the API requests the frontend makes, and has exposed it as a Python-consumable API with Passkey authentication support. Genius.
 
 As an aside, the API mentions Python "descriptors", which I'd not heard of, but seems like an intriguing functionality worth exploring...
 
