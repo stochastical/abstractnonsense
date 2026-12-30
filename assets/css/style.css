@@ -15,7 +15,7 @@
     --color-border:        color-mix(in oklab, var(--color-fg) 12%, transparent);
     --color-border-strong: color-mix(in oklab, var(--color-fg) 24%, transparent);
     --color-muted:         light-dark(oklch(0.46 0.012 260), oklch(0.75 0.008 80));
-    --color-faint:         light-dark(oklch(0.62 0.010 260), oklch(0.60 0.008 80));
+    --color-faint:         light-dark(oklch(0.55 0.010 260), oklch(0.60 0.008 80));
 
     --color-link:          var(--color-accent);
     --color-rss:           light-dark(oklch(0.74 0.16 60), oklch(0.78 0.16 60));
