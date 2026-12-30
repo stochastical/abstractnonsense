@@ -1073,6 +1073,9 @@ article > footer {
     letter-spacing: -0.02em;
 }
 
+/* The page title doesn't need a section link */
+.home-intro > h1 > .heading-anchor { display: none; }
+
 /* Name that flips to its pronunciation (home page heading) */
 .name-flip {
     display: inline-grid;
