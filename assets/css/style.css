@@ -1073,6 +1073,62 @@ article > footer {
     letter-spacing: -0.02em;
 }
 
+/* Name that flips to its pronunciation (home page heading) */
+.name-flip {
+    display: inline-grid;
+    justify-items: start;
+    cursor: pointer;
+    text-decoration: underline dotted var(--color-faint) 2px;
+    text-underline-offset: 0.2em;
+}
+
+.name-flip:focus,
+main:focus { outline: none; }
+
+.name-flip:has(:focus-visible) {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+    border-radius: var(--radius-sm);
+}
+
+/* One text fades out before the other fades in, so they never overlap.
+   The delays on the resting state also set how long the IPA lingers (500ms). */
+.name-flip > * {
+    grid-area: 1 / 1;
+    white-space: nowrap;
+    transition: opacity var(--transition-fast), translate var(--transition-fast);
+    /* Keep each text on its own layer so Safari doesn't re-rasterise it mid-fade */
+    will-change: opacity, translate;
+}
+
+.name-flip-name { transition-delay: 620ms; }
+
+.name-flip-ipa {
+    font-weight: 400;
+    text-decoration: none;
+    opacity: 0;
+    translate: 0 0.35em;
+    pointer-events: none;
+    transition-delay: 500ms;
+}
+
+.name-flip:is(:hover, :has(:focus-visible)) {
+    > .name-flip-name { opacity: 0; translate: 0 -0.35em; transition-delay: 0s; }
+    > .name-flip-ipa { opacity: 1; translate: 0 0; pointer-events: auto; transition-delay: 120ms; }
+}
+
+/* Touch: a tap focuses the name, and tapping elsewhere takes focus away */
+@media (hover: none) {
+    .name-flip:focus-within {
+        > .name-flip-name { opacity: 0; translate: 0 -0.35em; transition-delay: 0s; }
+        > .name-flip-ipa { opacity: 1; translate: 0 0; pointer-events: auto; transition-delay: 120ms; }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .name-flip > * { transition-duration: 0s; translate: none !important; }
+}
+
 .home-section {
     margin-top: var(--space-2xl);
 }
@@ -1231,18 +1287,18 @@ object[type="image/svg+xml"] {
 }
 
 /* ------------------------- ICON DECORATORS ------------------------------ */
-a[href*="github.com"]::before,
-a[href*="arxiv.org"]::before,
-a[href^="mailto:"]::before,
-a[href*="mathstodon.xyz/@"]::before,
-a[href*="wikipedia.org/"]::before {
-    /* An inline non-breaking space, not an inline-block: browsers may wrap
-       after an inline-block, stranding the icon at the end of a line.
-       The space plus padding makes room for a 1em icon and a gap. */
-    content: "\a0";
-    padding-left: 0.95em;
+/* :where() keeps specificity low, so the opt-outs below still win */
+a:where([href*="github.com"], [href*="arxiv.org"], [href^="mailto:"],
+        [href*="mathstodon.xyz/@"], [href*="wikipedia.org/"])::before {
+    /* An inline-block: Safari draws stray edges around a masked inline box */
+    content: "";
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    margin-right: 0.2em;
+    vertical-align: -0.12em;
     background: currentColor;
-    mask: var(--icon) left center / 1em 1em no-repeat;
+    mask: var(--icon) center / contain no-repeat;
 }
 a[href*="github.com"]::before {
     --icon: var(--icon-github);

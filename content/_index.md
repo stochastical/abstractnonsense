@@ -1,4 +1,4 @@
-# Hi, I'm Yossi Frenkel
+# Hi, I'm <span class="name-flip" tabindex="-1"><span class="name-flip-name">Yossi Frenkel</span><a class="name-flip-ipa" lang="en-AU-fonipa" href="https://ipa-reader.com/?text=j%C9%94si%CB%90%20%CB%88fre%C9%AA%C5%8Bk%CA%8Al&voice=Russell" aria-label="Hear my name pronounced on ipa-reader.com">jɔsiː ˈfreɪŋkʊl</a></span> {#hi-im-yossi-frenkel}
 
 Welcome to _Abstract Nonsense_! [hover here](fn "[Abstract Nonsense](https://en.wikipedia.org/wiki/Abstract_nonsense) is a whimsical name for the mathematical subject of [Category theory](https://en.wikipedia.org/wiki/Category_theory). It's also my domain of all things arcane.")
 
