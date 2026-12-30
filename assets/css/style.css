@@ -790,6 +790,51 @@ article > footer {
     color: var(--color-accent);
 }
 
+/* --------------------------- TABLE OF CONTENTS -------------------------- */
+:is(.toc-inline, .toc-margin) {
+    font-family: var(--font-sans);
+    font-size: 0.86rem;
+    line-height: 1.45;
+
+    ul { list-style: none; padding: 0; }
+    ul ul { padding-left: 1rem; }
+    li { margin-block: 0.3rem; }
+    a { color: var(--color-muted); }
+    a:hover,
+    a:focus-visible { color: var(--color-accent); }
+}
+
+.toc-margin { display: none; }
+
+/* Wide enough for a 13rem column beside the text */
+@media (min-width: 80rem) {
+    article:has(> .toc-margin) { position: relative; }
+    .toc-inline { display: none; }
+
+    /* Spans the article's height so the list can stick while reading */
+    .toc-margin {
+        display: block;
+        position: absolute;
+        inset-block: 0;
+        inset-inline-start: calc(100% + 2rem);
+        width: 13rem;
+    }
+
+    .toc-sticky {
+        position: sticky;
+        top: var(--space-lg);
+        max-height: calc(100dvh - 2 * var(--space-lg));
+        overflow-y: auto;
+        padding-left: var(--space-md);
+        border-left: 1px solid var(--color-border);
+    }
+
+    .toc-title {
+        font-weight: 600;
+        color: var(--color-fg);
+    }
+}
+
 /* ----------------------------- PAGE HEADER ------------------------------ */
 .page-header {
     margin-bottom: var(--space-xl);

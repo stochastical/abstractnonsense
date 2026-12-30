@@ -1,0 +1,20 @@
+{{- /* Contents for long posts: a sticky list in the right margin on wide
+       screens, a collapsed disclosure otherwise (CSS shows one at a time).
+       Override with `toc: true` or `toc: false` in front matter. */ -}}
+{{- $long := and (gt .WordCount 600) (ge (len .Fragments.Identifiers) 3) -}}
+{{- $show := $long -}}
+{{- if isset .Params "toc" }}{{ $show = .Params.toc }}{{ end -}}
+{{- if and $show .Fragments.Headings -}}
+{{- /* Drop Hugo's id, since the list appears twice */ -}}
+{{- $list := replaceRE ` id="TableOfContents"` "" .TableOfContents | safeHTML -}}
+<details class="toc-inline">
+    <summary>Contents</summary>
+    {{ $list }}
+</details>
+<aside class="toc-margin" aria-label="Contents">
+    <div class="toc-sticky">
+        <p class="toc-title">Contents</p>
+        {{ $list }}
+    </div>
+</aside>
+{{- end -}}
