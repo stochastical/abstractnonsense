@@ -19,7 +19,15 @@
     {{- if and .IsPage (in site.Params.mainSections .Section) }}
     {{ partial "zotero.html" . }}
     {{- end }}
-    <link rel="stylesheet" href="{{ (resources.Get "css/style.css" | minify | fingerprint).RelPermalink }}">
+    {{- /* icons.css is a template that inlines assets/icons; bundle it with the main styles. */ -}}
+    {{- /* Both steps cache by target path, so key the paths on the icons: otherwise
+           `hugo server` keeps serving the old set after one is added or changed. */ -}}
+    {{- $key := "" }}
+    {{- range resources.Match "icons/*.svg" }}{{ $key = print $key .Name .Content }}{{ end }}
+    {{- $key = md5 $key }}
+    {{- $icons := resources.Get "css/icons.css" | resources.ExecuteAsTemplate (printf "css/icons.%s.css" $key) . }}
+    {{- $styles := slice $icons (resources.Get "css/style.css") | resources.Concat (printf "css/site.%s.css" $key) }}
+    <link rel="stylesheet" href="{{ ($styles | minify | fingerprint).RelPermalink }}">
     <link rel="stylesheet" href="{{ (resources.Get "css/syntax.css" | minify | fingerprint).RelPermalink }}">
     <!-- RSS feed -->
     {{- with .OutputFormats.Get "rss" -}}

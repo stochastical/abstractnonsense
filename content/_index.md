@@ -8,4 +8,4 @@ I enjoy writing about maths, computer science, and anything that piques my curio
 
 ## Contact me
 
-I'd love to hear from you! Feel free to email me at [`hello@abstractnonsense.xyz`](mailto:hello@abstractnonsense.xyz?subject=Hi&body=Hello,) or start a [discussion on GitHub](https://github.com/stochastical/abstractnonsense/discussions).
+I'd love to hear from you! Feel free to email me at [`hello@abstractnonsense.xyz`](mailto:hello@abstractnonsense.xyz?subject=Hi&body=Hello,) or start a [discussion on GitHub](https://github.com/stochastical/abstractnonsense/discussions). You can also find me on Mastodon at [@subset@mathstodon.xyz](https://mathstodon.xyz/@subset).

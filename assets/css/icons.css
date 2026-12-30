@@ -1,0 +1,6 @@
+/* Hugo template: defines an --icon-<name> property for each assets/icons/<name>.svg */
+:root {
+{{- range resources.Match "icons/*.svg" }}
+    --icon-{{ path.BaseName .Name }}: url("data:image/svg+xml;base64,{{ .Content | base64Encode }}");
+{{- end }}
+}
